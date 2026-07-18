@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+# bundled OCR engine — install Tesseract separately (see README)
+Tesseract-OCR/
+# runtime + user data
+output/
+uploads/
+*.pdf
+*.docx
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
